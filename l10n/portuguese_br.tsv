@@ -1,0 +1,174 @@
+ID	pt-br
+qc_this_language	Português (BR)
+qc_ptm_general_yes	Sim
+qc_ptm_general_no	Não
+qc_ptm_general_greeting	Olá!
+qc_ptm_general_thanks	Obrigado!
+qc_ptm_general_apology	Desculpa...
+qc_ptm_general_curse	$#@%!
+qc_ptm_general_forgive	Sem problemas.
+qc_ptm_general_acknowledged	Entendido.
+qc_ptm_general_goodgame_normal	gg
+qc_ptm_general_goodgame_toxic	ggez
+qc_ptm_general_bye	Tchau!
+qc_ptm_general_brb	Preciso me afastar por um momento.
+qc_ptm_general_nokeyboard	Estou sem teclado.
+qc_ptm_general_leaving_soon	Preciso ir em breve.
+qc_ptm_general_leaving_last_game	Este será meu último assalto.
+qc_ptm_general_healembargo	Por favor, não me cure — estou usando uma build de vida baixa.
+qc_ptm_general_achievementhunting	Estou caçando conquistas.
+qc_ptm_comms_claim	Eu cuido disso!
+qc_ptm_comms_help	Me ajude!
+qc_ptm_comms_follow	Siga-me!
+qc_ptm_comms_attack	Atacar!
+qc_ptm_comms_defend	Defendam o objetivo!
+qc_ptm_comms_regroup	Precisamos nos reagrupar!
+qc_ptm_comms_reviving	Eu vou reviver!
+qc_ptm_comms_comehere	Venha aqui!
+qc_ptm_comms_caution	Cuidado!
+qc_ptm_comms_opening_door	Eu vou abrir esta porta!
+qc_ptm_comms_jammed_drill	A furadeira travou!
+qc_ptm_comms_jammed_hack	O hack travou!
+qc_ptm_direction_left	Esquerda!
+qc_ptm_direction_right	Direita!
+qc_ptm_direction_up	Cima!
+qc_ptm_direction_down	Baixo!
+qc_ptm_direction_forward	Frente!
+qc_ptm_direction_backward	Trás!
+qc_ptm_tactic_ask_stealth	Vamos fazer em stealth?
+qc_ptm_tactic_ask_hybrid	Vamos fazer stealth parcial?
+qc_ptm_tactic_ask_loud	Vamos no barulho (loud)?
+qc_ptm_tactic_suggest_stealth	Vamos em stealth!
+qc_ptm_tactic_suggest_hybrid	Vamos em stealth parcial!
+qc_ptm_tactic_suggest_loud	Vamos no barulho (loud)!
+qc_ptm_need_docbag	Preciso de uma Bolsa Médica!
+qc_ptm_need_fak	Preciso de um Kit de Primeiros Socorros!
+qc_ptm_need_ammo	Preciso de uma Bolsa de Munição!
+qc_ptm_need_ecm	Coloque um ECM!
+qc_ptm_need_sentrygun	Coloque uma Sentinela aqui!
+qc_ptm_need_sentrygun_silent	Coloque uma Sentinela Silenciada aqui!
+qc_ptm_need_tripmine	Coloque uma Mina Terrestre aqui!
+qc_ptm_need_shapedcharge	Coloque uma Carga Moldada aqui!
+qc_ptm_need_bodybags	Preciso de Sacos para Cadáveres!
+qc_ptm_need_grenades	Coloque uma Caixa de Granadas aqui!
+qc_ptm_need_convert	Preciso de um Joker!
+qc_ptm_need_ties	Preciso amarrar esta pessoa!
+qc_equipment_ties	Braçadeiras
+qc_ptm_enemy_sniper	Sniper!
+qc_ptm_enemy_cloaker	Cloaker!
+qc_ptm_enemy_taser	Taser!
+qc_ptm_enemy_dozer	Bulldozer!
+qc_ptm_enemy_medic	Médico inimigo!
+qc_ptm_enemy_shield	Shield!
+qc_ptm_enemy_winters	Capitão Winters!
+qc_ptm_enemy_msniper	Marshal Marksman!
+qc_ptm_enemy_mshield	Marshal Shield!
+qc_ptm_enemy_swatturret	Torreta da SWAT!
+qc_wp_look	Olhar
+qc_wp_go	Ir
+qc_wp_bag	Bolsa
+qc_wp_kill	Matar
+qc_wp_deploy	Implantar
+qc_wp_interact	Interagir
+qc_wp_defend	Defender
+qc_wp_avoid	Evitar
+qc_hud_needs_something_template	Eu preciso...
+qc_alert_player_gcw	[$USERNAME] está usando Custom Waypoints do Goonmod. A sincronização pode ser limitada.
+qc_alert_player_registered_version_match	Conectado a [$USERNAME]. Pronto para sincronizar waypoints.
+qc_alert_player_registered_version_mismatch	Não foi possível conectar a [$USERNAME]. (Incompatibilidade de versão: [deles: $PEER_VERSION] [sua: $YOUR_VERSION])
+qc_error_chat_rate_limited	Enviando mensagens rápido demais! Aguarde mais $COOLDOWN segundos.
+qc_controller_pc	Mouse + Teclado
+qc_controller_xbox360	Controle Xbox 360
+qc_controller_xb1	Controle Xbox One
+qc_controller_ps3	Controle PlayStation 3
+qc_controller_ps4	Controle PlayStation 4
+qc_controller_vr	Controle VR
+qc_controller_steam	Controle Steam
+qc_controller_gamepad	Controle Genérico
+qc_menu_main_title	QuickChat
+qc_menu_main_desc	Editar configurações do QuickChat
+qc_menu_binds_title	Editar Atalhos
+qc_menu_binds_desc	Reatribuir teclas personalizadas para o QuickChat
+qc_menu_settings_title	Editar Configurações
+qc_menu_settings_desc	Configurar opções e comportamento do menu.
+qc_menu_keybind_radial_title	Radial: [$NAME]
+qc_menu_keybind_radial_desc	Abre um menu radial para enviar mensagens ou waypoints.
+qc_menu_keybind_quick_ping_title	Ping Rápido
+qc_menu_keybind_quick_ping_desc	Coloca instantaneamente um waypoint onde você está olhando.
+qc_menu_keybind_clear_my_waypoints_title	Limpar Meus Waypoints
+qc_menu_keybind_clear_my_waypoints_desc	Remove os waypoints que você colocou.
+qc_menu_keybind_clear_all_waypoints_title	Limpar Todos os Waypoints
+qc_menu_keybind_clear_all_waypoints_desc	Remove todos os waypoints.
+qc_menu_keybind_modifier_force_position_title	Modificador: Apenas Waypoint de Posição
+qc_menu_keybind_modifier_force_position_desc	Enquanto pressionado, força qualquer waypoint colocado a ser apenas posição estática (sem marcadores de objeto).
+qc_menu_keybind_modifier_force_timer_title	Modificador: Apenas Waypoint com Temporizador
+qc_menu_keybind_modifier_force_timer_desc	Enquanto pressionado, força qualquer waypoint colocado a ter temporizador.
+qc_menu_keybind_modifier_secondary_interact_title	Modificador: Forçar Interação Secundária
+qc_menu_keybind_modifier_secondary_interact_desc	Enquanto pressionado, pressionar o atalho de waypoint permitirá apenas remover seu waypoint ou confirmar o de um colega.
+qc_menu_status_on	Ativado
+qc_menu_status_off	Desativado
+qc_menu_dialog_accept	Ok
+qc_menu_bind_prompt_unbind	Desvincular
+qc_menu_dialog_cancel	Cancelar
+qc_menu_bind_prompt_unbound_title	Botão desvinculado
+qc_menu_bind_prompt_unbound_desc	[$KEYNAME] desvinculado de [$ACTION].
+qc_menu_bind_prompt_conflict_title	Conflito de Atalho
+qc_menu_bind_prompt_conflict_desc	Não foi possível vincular [$KEYNAME]: o botão já está vinculado a [$ACTION].
+qc_menu_bind_prompt_keyboard_title	Vincular tecla do teclado
+qc_menu_bind_prompt_keyboard_desc	Aguardando entrada do teclado...\nPressione uma tecla para vincular.\nOU pressione [$BTN_UNBIND] para desvincular.\nOU pressione [$BTN_CANCEL] para cancelar.
+qc_menu_bind_prompt_controller_title	Vincular botão do controle
+qc_menu_bind_prompt_controller_desc	Aguardando entrada do controle...\nPressione um botão do controle para vincular.\nOU pressione [$BTN_UNBIND] para desvincular.\nOU pressione [$BTN_CANCEL] para cancelar.
+qc_bind_status_success_title	Sucesso
+qc_bind_status_success_desc	[$ACTION] vinculado a [$KEYNAME].
+qc_bind_status_unbound	[Não Vinculado]
+qc_bind_status_title	Vinculado a: [$KEYNAME]
+qc_bind_status_desc	Clique para vincular um botão...
+qc_menu_customize_radial_title	Personalizar Radial.
+qc_menu_customize_radial_desc	Clique para personalizar um menu radial.
+qc_menu_customize_voiceline_title	Comando de voz
+qc_menu_customize_voiceline_desc	Uma fala sincronizada que toca quando esta opção é selecionada.
+qc_menu_customize_anim_title	Gesto
+qc_menu_customize_anim_desc	Uma animação de braço em primeira pessoa sincronizada que toca quando esta opção é selecionada.
+qc_menu_waypoint_timer_title	Temporizador
+qc_menu_waypoint_timer_desc	Contagem regressiva sincronizada em segundos para este waypoint. Defina como 0 para desativar.
+qc_menu_waypoint_icon_title	Ícone
+qc_menu_waypoint_icon_desc	O ícone sincronizado para este waypoint.
+qc_menu_waypoint_label_title	Rótulo
+qc_menu_waypoint_label_desc	O texto predefinido sincronizado que aparecerá neste waypoint.
+qc_menu_ptm_title	Mensagem Pré-Traduzida
+qc_menu_ptm_desc	Uma mensagem pré-traduzida que será enviada no chat. Outros usuários com QuickChat verão a mensagem no idioma selecionado por eles.
+qc_menu_waypoint_title	Waypoint
+qc_menu_waypoint_desc	Um marcador sincronizado no HUD que mostra uma posição, pessoa ou objeto de interesse, definido por um jogador.
+qc_menu_waypoints_ping_sound_enabled_title	Som de Ping Ativado
+qc_menu_waypoints_ping_sound_enabled_desc	Toca um som sempre que alguém coloca um novo waypoint.
+qc_menu_waypoints_acknowledged_sound_enabled_title	Som de Confirmação Ativado
+qc_menu_waypoints_acknowledged_sound_enabled_desc	Toca um som sempre que alguém confirma qualquer waypoint.
+qc_menu_waypoints_unacknowledge_sound_enabled_title	Som de Remoção de Confirmação Ativado
+qc_menu_waypoints_unacknowledge_sound_enabled_desc	Toca um som sempre que alguém remove a confirmação de um waypoint.
+qc_menu_waypoints_generic_sound_volume_title	Volume
+qc_menu_waypoints_generic_sound_volume_desc	Altura do som
+qc_menu_waypoints_generic_sound_id_title	Arquivo de som
+qc_menu_waypoints_generic_sound_id_desc	Escolha qual som tocar para este evento.
+qc_menu_debug_logs_enabled_title	Logs de depuração
+qc_menu_debug_logs_enabled_desc	Mensagens de diagnóstico. Deixe desativado para melhor desempenho.
+qc_menu_compatibility_gcw_enabled_title	Compatibilidade: Custom Waypoints do Goonmod
+qc_menu_compatibility_gcw_enabled_desc	Permite enviar/receber waypoints com colegas que usam Custom Waypoints do Goonmod.
+qc_menu_waypoints_alert_on_registration_title	Notificar quando colegas tiverem QuickChat
+qc_menu_waypoints_alert_on_registration_desc	Mostra uma notificação privada de sistema no chat quando um colega usando QuickChat entra na partida.
+qc_menu_waypoints_aim_dot_threshold_title	Sensibilidade de \"Remover/Confirmar\"
+qc_menu_waypoints_aim_dot_threshold_desc	O quão perto você precisa mirar em um waypoint para removê-lo ou confirmá-lo.
+qc_menu_waypoints_attenuate_alpha_mode_title	Waypoints Esmaecidos
+qc_menu_waypoints_attenuate_alpha_mode_desc	Esmaece os waypoints para evitar que poluam a tela.
+qc_menu_waypoints_attenuate_alpha_mode_option_hide_disabled	Sempre Mostrar
+qc_menu_waypoints_attenuate_alpha_mode_option_hide_center	Esmaecer no Centro
+qc_menu_waypoints_attenuate_alpha_mode_option_hide_edges	Esmaecer nas Bordas
+qc_menu_waypoints_attenuate_alpha_min_title	Transparência do Waypoint Esmaecido
+qc_menu_waypoints_attenuate_alpha_min_desc	Opacidade dos waypoints esmaecidos. Números maiores ficam mais visíveis.
+qc_menu_waypoints_attentuate_dot_threshold_title	Limite Distante de Esmaecimento do Waypoint
+qc_menu_waypoints_attentuate_dot_threshold_desc	A distância na tela em que o waypoint começa a esmaecer.
+qc_menu_user_language_title	Idioma do Usuário
+qc_menu_user_language_title_desc	Escolha o seu idioma.
+qc_menu_waypoints_auto_icon_title	Ícone Automático
+qc_menu_waypoints_auto_icon_desc	Para pings rápidos, determina o ícone do waypoint automaticamente.
+qc_menu_debug_draw_enabled_title	Logs de depuração
+qc_menu_debug_draw_enabled_desc	Mensagens de diagnóstico para desenvolvimento ou solução de problemas.
